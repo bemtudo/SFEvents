@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T07:30:51.624464+00:00",
+  "updated_at": "2026-12-04T20:18:29.321566+00:00",
   "count": 541,
   "events": [
     {
-      "id": "ical-3272475083656170101",
+      "id": "ical-3321657289647275680",
       "title": "The Noon Ride",
       "type": "bike",
       "venue": "2210 Page Mill Rd\\, Los Altos Hills\\, CA 94022\\, USA",
@@ -18,7 +18,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-973656102592223771",
+      "id": "ical-3833155721471890021",
       "title": "Rapha RADLER WILLKOMMEN-HAPPY HOUR!",
       "type": "bike",
       "venue": "2198 Filbert St\\, San Francisco\\, CA 94123\\, USA",
@@ -33,7 +33,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-4325098169279077687",
+      "id": "ical-509137557788011019",
       "title": "SFCC COFFEE RIDE",
       "type": "bike",
       "venue": "37.773497\\, -122.441015",
@@ -48,7 +48,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5361889155586119332",
+      "id": "ical-371857833905247013",
       "title": "SF Bike Party",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -63,7 +63,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-489222268135395927",
+      "id": "ical-8495223753275798570",
       "title": "Bespoke Cycles Shop Ride",
       "type": "bike",
       "venue": "SF Bay Area Bike Rides",
@@ -78,7 +78,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5795045509289511976",
+      "id": "ical-6364080829968936006",
       "title": "Scotty\u2019s Ride",
       "type": "bike",
       "venue": "Golden Gate Bridge Welcome Center\\, Golden Gate Bridge\\, Coastal T",
@@ -93,7 +93,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3679449467683814458",
+      "id": "ical-4334152703868698468",
       "title": "Alto Velo C Ride",
       "type": "bike",
       "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
@@ -108,52 +108,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5708166661364455994",
-      "title": "Alto Velo A Ride",
-      "type": "bike",
-      "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "<a href=\"https://www.altovelo.org/a-ride\">https://www.altovelo.",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-2916047449162597584",
-      "title": "Alto Velo B Ride",
-      "type": "bike",
-      "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "<a href=\"https://www.altovelo.org/b-ride\">https://www.altovelo.",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-2452391872792329125",
-      "title": "The Spectrum Ride",
-      "type": "bike",
-      "venue": "West Homestead Road\\, W Homestead Rd\\, Cupertino\\, CA\\, USA",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "Start: Saturday at 9 am\\, and typically rolls past downtown Los",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-2486573992004292389",
+      "id": "ical-8723768723964481854",
       "title": "Alto Velo Women\u2019s/WTFNB Ride",
       "type": "bike",
       "venue": "Varies Weekly",
@@ -168,7 +123,52 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-7203321772423928400",
+      "id": "ical-6780210770445932129",
+      "title": "The Spectrum Ride",
+      "type": "bike",
+      "venue": "West Homestead Road\\, W Homestead Rd\\, Cupertino\\, CA\\, USA",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "Start: Saturday at 9 am\\, and typically rolls past downtown Los",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-739053825044808599",
+      "title": "Alto Velo B Ride",
+      "type": "bike",
+      "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "<a href=\"https://www.altovelo.org/b-ride\">https://www.altovelo.",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-7280999338624690107",
+      "title": "Alto Velo A Ride",
+      "type": "bike",
+      "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "<a href=\"https://www.altovelo.org/a-ride\">https://www.altovelo.",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-2142773830467455969",
       "title": "Roasters Ride",
       "type": "bike",
       "venue": "Java Hut\\, 760 Center Blvd\\, Fairfax\\, CA 94930\\, USA",
@@ -183,7 +183,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2030613736189477984",
+      "id": "ical-7412481391323912378",
       "title": "Fatcake FTWNB + Allies Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -198,7 +198,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-646050290552310825",
+      "id": "ical-5103011669369271866",
       "title": "Pas Normal Social Road Ride",
       "type": "bike",
       "venue": "Pas Normal Studios San Francisco\\, 799 Haight St\\, San Francisco\\,",
@@ -213,7 +213,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-8876405729967690398",
+      "id": "ical-4497648121019907776",
       "title": "The Morning Ride",
       "type": "bike",
       "venue": "296 Main St\\, Los Altos\\, CA 94022\\, USA",
@@ -228,7 +228,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5162154059476670642",
+      "id": "ical-853665828005878700",
       "title": "Fatcake HEADLANDS + ARSICAULT BAKERY Ride",
       "type": "bike",
       "venue": "Golden Gate Bridge Welcome Center\\, Golden Gate Bridge\\, Coastal T",
@@ -243,7 +243,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5097586673613826573",
+      "id": "ical-7501671018864357505",
       "title": "Ornot After Cake Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -258,7 +258,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3752390081220148121",
+      "id": "ical-9090653166103299223",
       "title": "SF Bike & Brew",
       "type": "bike",
       "venue": "Varies Weekly",
@@ -273,7 +273,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1596335496259124221",
+      "id": "ical-5629299713555745327",
       "title": "Rapha RCC SF DONUT RIDE",
       "type": "bike",
       "venue": "Rapha San Francisco\\, 2198 Filbert St\\, San Francisco\\, CA 94123\\,",
@@ -288,7 +288,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1062391332635704321",
+      "id": "ical-6641461126479017790",
       "title": "Butterlap",
       "type": "bike",
       "venue": "Fort Point Ferry Building\\, One\\, Ferry Building\\, San Francisco\\,",
@@ -303,22 +303,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-7988073763844771448",
-      "title": "Fatcake WILDCARD Ride",
-      "type": "bike",
-      "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
-      "city": "SF",
-      "date": "Thu Dec 7",
-      "date_raw": "2023-12-07T06:30:00",
-      "time": "6:30 AM",
-      "description": "<a href=\"https://www.fatcake.cc/rides\">https://www.fatcake.cc/r",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-1032637027519726083",
+      "id": "ical-5266117717298990021",
       "title": "Fatcake FIRST DONUT ALLEY Ride",
       "type": "bike",
       "venue": "RGM9+4V\\, Sausalito\\, CA 94965\\, USA",
@@ -333,7 +318,22 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-4963893663358669974",
+      "id": "ical-2802331477934212792",
+      "title": "Fatcake WILDCARD Ride",
+      "type": "bike",
+      "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
+      "city": "SF",
+      "date": "Thu Dec 7",
+      "date_raw": "2023-12-07T06:30:00",
+      "time": "6:30 AM",
+      "description": "<a href=\"https://www.fatcake.cc/rides\">https://www.fatcake.cc/r",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-3174478342750363918",
       "title": "Ornot Women's Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -348,7 +348,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3533505729392712324",
+      "id": "ical-4264053139672996016",
       "title": "East Bay Bike Party",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -363,7 +363,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3033548872222574888",
+      "id": "ical-4511293185818347292",
       "title": "Huckberry Ramble",
       "type": "bike",
       "venue": "Huckleberry Bicycles\\, 1255 Battery St Suite 120\\, San Francisco\\,",
@@ -378,7 +378,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5976378857052946063",
+      "id": "ical-4762727174742361090",
       "title": "Rapha RCCSFC EAST BAY RIDE",
       "type": "bike",
       "venue": "1934 Broadway\\, Oakland\\, CA 94612\\, USA",
@@ -393,7 +393,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-6919578991306214752",
+      "id": "ical-1213340159236412562",
       "title": "Fatcake FTWNB Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -408,7 +408,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-684403797914778669",
+      "id": "ical-8334418168239734182",
       "title": "Ornot After Work Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -423,7 +423,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1926596818259047858",
+      "id": "ical-6809500260620118794",
       "title": "San Jose Bike Party",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -438,7 +438,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-498164261400629397",
+      "id": "ical-7095839926012115941",
       "title": "Let It Slow Ride",
       "type": "bike",
       "venue": "Duboce Park\\, San Francisco\\, CA 94117\\, USA",
@@ -453,7 +453,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-493155644817631684",
+      "id": "ical-8183262638814809858",
       "title": "Midnight Mystery Ride SF Chapter",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -468,7 +468,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-8926198052013580891",
+      "id": "ical-378538020863913039",
       "title": "Fatcake FTWNB Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -483,7 +483,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-8965933118720012124",
+      "id": "ical-6192696078746835430",
       "title": "Ornot Women's Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -498,7 +498,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2620547805938852416",
+      "id": "ical-3584827216696148874",
       "title": "Fatcake FTWNB Wildcard Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -513,7 +513,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3426868881636681249",
+      "id": "ical-8909415981656678043",
       "title": "Ornot After Work Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -528,7 +528,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-9158566288877251037",
+      "id": "ical-1710172787079092757",
       "title": "SF Critical Mass",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -543,7 +543,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3593590198315642525",
+      "id": "ical-168991600594670939",
       "title": "Huckberry TWO TICKETS TO PARADISE ride",
       "type": "bike",
       "venue": "Huckleberry Bicycles\\, 1255 Battery St Suite 120\\, San Francisco\\,",
@@ -572,169 +572,6 @@
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
-    },
-    {
-      "id": "smcl-6ae388d7fee2d21deb26acae-12041000",
-      "title": "Pacifica Friends of the Library Book Sale",
-      "type": "family",
-      "venue": "Pacifica Sharp Park",
-      "city": "Peninsula",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T10:00:00-08:00",
-      "time": "10:00 AM",
-      "description": "Browse & buy beautiful children\u2019s books, cookbooks, art books, collectibles & thousands more titles. Proceeds benefit San Mateo County Libraries' programming. Learn more at PacificaFriendsoftheLibrary.org .",
-      "url": "https://smcl.bibliocommons.com/events/6ae388d7fee2d21deb26acae",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "kids"
-      ],
-      "kind": "storytime"
-    },
-    {
-      "id": "smcl-6958493ae3e3999b5c057d97-12041030",
-      "title": "Family Musical Storytime",
-      "type": "family",
-      "venue": "Half Moon Bay",
-      "city": "Peninsula",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T10:30:00-08:00",
-      "time": "10:30 AM",
-      "description": "Come along on an imaginary adventure. Hear new stories, sing songs, and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.",
-      "url": "https://smcl.bibliocommons.com/events/6958493ae3e3999b5c057d97",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "toddler"
-      ],
-      "kind": "music"
-    },
-    {
-      "id": "smcl-6a32cf43414ef43d00973113-12041030",
-      "title": "Baby Bounce & Grown-Up Gathering",
-      "type": "family",
-      "venue": "San Carlos",
-      "city": "Peninsula",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T10:30:00-08:00",
-      "time": "10:30 AM",
-      "description": "Centered around parent/caregiver-child interactions, this storytime is for newborns and babies up to 18 months old . Please join us for rhymes, lap bounces, singing, and a story. The storytime portion runs 10:30-11:00 AM",
-      "url": "https://smcl.bibliocommons.com/events/6a32cf43414ef43d00973113",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "baby",
-        "toddler"
-      ],
-      "kind": "movement"
-    },
-    {
-      "id": "smcl-6a481bbedfaffd2186cace6e-12041030",
-      "title": "Family Storytime With Stay & Play",
-      "type": "family",
-      "venue": "Foster City",
-      "city": "Peninsula",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T10:30:00-08:00",
-      "time": "10:30 AM",
-      "description": "Join us for a delightful Family Storytime, featuring a range of stories, songs and lap bounces or movement rhymes. Ideal for children between the ages of 0-5 and their caregivers, we provide a welcoming environment to fo",
-      "url": "https://smcl.bibliocommons.com/events/6a481bbedfaffd2186cace6e",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "preschool",
-        "kids"
-      ],
-      "kind": "play"
-    },
-    {
-      "id": "smcl-69555a77bbe7a1f3ba645f2a-12041030",
-      "title": "Bilingual Storytime / Hora de Cuentos Biling\u00fce",
-      "type": "family",
-      "venue": "East Palo Alto",
-      "city": "Peninsula",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T10:30:00-08:00",
-      "time": "10:30 AM",
-      "description": "Join us for bilingual Spanish and English stories and music the whole family will love! Children of all ages will enjoy listening, singing, and playing along. Afterwards, stay for a fun craft activity! \u00a1Acomp\u00e1\u00f1enos para ",
-      "url": "https://smcl.bibliocommons.com/events/69555a77bbe7a1f3ba645f2a",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "kids"
-      ],
-      "kind": "storytime"
-    },
-    {
-      "id": "bpl-17422231",
-      "title": "Bilingual Baby Bounce (Spanish/Espa\u00f1ol)",
-      "type": "family",
-      "venue": "West Branch",
-      "city": "Berkeley",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T10:30:00-08:00",
-      "time": "10:30 AM",
-      "description": "Storytime in Spanish and English for babies and toddlers",
-      "url": "https://berkeleypubliclibrary.libnet.info/event/17422231",
-      "image": "",
-      "source": "Berkeley Library",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "baby",
-        "toddler"
-      ],
-      "kind": "movement"
-    },
-    {
-      "id": "smcl-6b0366bf6aae8314dada2fff-12041100",
-      "title": "Bookmobile Stop at Moss Beach Park",
-      "type": "family",
-      "venue": "Moss Beach Park",
-      "city": "Peninsula",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T11:00:00-08:00",
-      "time": "11:00 AM",
-      "description": "Check us out! The Bookmobile extends full library services to residents in rural areas. We have books, DVDs, and the Library of Things. Materials are available in English and other languages for children and adults. Come",
-      "url": "https://smcl.bibliocommons.com/events/6b0366bf6aae8314dada2fff",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "kids"
-      ],
-      "kind": "outdoors"
-    },
-    {
-      "id": "bpl-17422288",
-      "title": "Stay-n-Play",
-      "type": "family",
-      "venue": "West Branch",
-      "city": "Berkeley",
-      "date": "Fri Dec 4",
-      "date_raw": "2026-12-04T11:00:00-08:00",
-      "time": "11:00 AM",
-      "description": "Stay-n-Play a while, right after our Bilingual Baby Bounce",
-      "url": "https://berkeleypubliclibrary.libnet.info/event/17422288",
-      "image": "",
-      "source": "Berkeley Library",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "baby"
-      ],
-      "kind": "play"
     },
     {
       "id": "smcl-6b0366d1d164f314d93d9179-12041330",
@@ -2079,7 +1916,7 @@
       "kind": "movement"
     },
     {
-      "id": "sfpl-6552776981418468387",
+      "id": "sfpl-912899118414416820",
       "title": "Presentation: Small Business Financial Management Essentials",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2094,7 +1931,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-1900605813831218771",
+      "id": "sfpl-876014425249754347",
       "title": "Social: Genealogy Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2109,7 +1946,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-8969739696633080632",
+      "id": "sfpl-5436235870580146025",
       "title": "Dialogue: ESL Online Convo Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2184,7 +2021,7 @@
       "kind": "storytime"
     },
     {
-      "id": "kqed-2335154326391747141",
+      "id": "kqed-7096743216822662418",
       "title": "Dinner Party: Evolution of Eating Well with Dr. Daniel Lieberman and Greens Restaurant",
       "type": "talks",
       "venue": "Greens Restaurant",
@@ -2641,7 +2478,7 @@
       "kind": "movement"
     },
     {
-      "id": "sfpl-5003929665944751682",
+      "id": "sfpl-8953711614926947808",
       "title": "Presentation: How to Recognize and Report Workplace Discrimination & Harassment",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2656,7 +2493,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-9030907866506049649",
+      "id": "sfpl-5454450429099523570",
       "title": "Workshop: San Francisco Genealogy Group",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2794,7 +2631,7 @@
       "kind": "storytime"
     },
     {
-      "id": "sfpl-5569013188200123435",
+      "id": "sfpl-4648295155126589651",
       "title": "Presentation: Darshan - The Act of \u201cSeeing\u201d in Hindu",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2865,7 +2702,7 @@
       "kid_friendly": false
     },
     {
-      "id": "kqed-2551721891726654231",
+      "id": "kqed-6857056177388842547",
       "title": "KQED Member Screening: \"All Creatures Great and Small\" Season 7 Premiere",
       "type": "talks",
       "venue": "The Commons at KQED",
@@ -2949,7 +2786,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-1891061582722296835",
+      "id": "sfpl-608222584130536055",
       "title": "Tutorial: Meet One-on-One with a CERTIFIED FINANCIAL PLANNER\u2122",
       "type": "talks",
       "venue": "SF Public Library",
@@ -3377,7 +3214,7 @@
       "kind": "play"
     },
     {
-      "id": "sfpl-8614127509069036080",
+      "id": "sfpl-4027862309011730058",
       "title": "Presentation: A Career in Nuclear Engineering and Fusion Research",
       "type": "talks",
       "venue": "SF Public Library",
@@ -3438,7 +3275,7 @@
       "kind": "other"
     },
     {
-      "id": "kqed-7020909844752751128",
+      "id": "kqed-6986848162537704898",
       "title": "Masa Making Party with Bolita Masa",
       "type": "talks",
       "venue": "The Commons at KQED",
@@ -4181,7 +4018,7 @@
       "kind": "play"
     },
     {
-      "id": "kqed-5418474864649329144",
+      "id": "kqed-8278053691199490778",
       "title": "Make-It Market: Holiday Gifts Edition",
       "type": "talks",
       "venue": "Blanco Modern Venue, Livermore",
@@ -4367,6 +4204,26 @@
       "kid_friendly": true,
       "ages": [
         "toddler"
+      ],
+      "kind": "storytime"
+    },
+    {
+      "id": "smcl-6b1304c2821b6e002c0ff254-12141100",
+      "title": "Hora de Cuentos/Storytime",
+      "type": "family",
+      "venue": "North Fair Oaks, Redwood City",
+      "city": "Peninsula",
+      "date": "Mon Dec 14",
+      "date_raw": "2026-12-14T11:00:00-08:00",
+      "time": "11:00 AM",
+      "description": "Join us on Mondays for stories and music the whole family will love! Children of all ages will enjoy listening, singing, and playing together. \u00a1Acomp\u00e1\u00f1enos Lunes para disfrutar cuentos y m\u00fasica que le encantar\u00e1 a toda la",
+      "url": "https://smcl.bibliocommons.com/events/6b1304c2821b6e002c0ff254",
+      "image": "",
+      "source": "San Mateo County Libraries",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "kids"
       ],
       "kind": "storytime"
     },
@@ -4857,7 +4714,7 @@
       "kind": "movement"
     },
     {
-      "id": "sfpl-5279559191190436239",
+      "id": "sfpl-6045876301634851567",
       "title": "Social: Genealogy Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -4872,7 +4729,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-4310144362230846364",
+      "id": "sfpl-2046047589758784647",
       "title": "Dialogue: ESL Online Convo Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -5594,7 +5451,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-3130015710594504347",
+      "id": "sfpl-5674906952081287103",
       "title": "Tutorial: Meet One-on-One with a CERTIFIED FINANCIAL PLANNER\u2122",
       "type": "talks",
       "venue": "SF Public Library",
@@ -6019,7 +5876,48 @@
       "kind": "storytime"
     },
     {
-      "id": "sfpl-626571065784505822",
+      "id": "bpl-18001042",
+      "title": "MOCHA Creative Art Play",
+      "type": "family",
+      "venue": "Tarea Hall Pittman South Branch",
+      "city": "Berkeley",
+      "date": "Thu Dec 17",
+      "date_raw": "2026-12-17T15:30:00-08:00",
+      "time": "3:30 PM",
+      "description": "Join us every week for different projects with a Teaching Artist from the Museum of Children's Art!",
+      "url": "https://berkeleypubliclibrary.libnet.info/event/18001042",
+      "image": "",
+      "source": "Berkeley Library",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "kids"
+      ],
+      "kind": "play"
+    },
+    {
+      "id": "bpl-17768584",
+      "title": "Winter Wonderland",
+      "type": "family",
+      "venue": "Claremont Branch",
+      "city": "Berkeley",
+      "date": "Thu Dec 17",
+      "date_raw": "2026-12-17T16:00:00-08:00",
+      "time": "4:00 PM",
+      "description": "A winter afternoon of crafting, music, and yummy treats as the year draws to a close \u2744\ufe0f.",
+      "url": "https://berkeleypubliclibrary.libnet.info/event/17768584",
+      "image": "",
+      "source": "Berkeley Library",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "toddler",
+        "preschool"
+      ],
+      "kind": "music"
+    },
+    {
+      "id": "sfpl-6919954270176654015",
       "title": "Library Commission Meeting",
       "type": "talks",
       "venue": "SF Public Library",
@@ -6116,6 +6014,108 @@
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
+    },
+    {
+      "id": "smcl-6958493ae3e3999b5c057d99-12181030",
+      "title": "Family Musical Storytime",
+      "type": "family",
+      "venue": "Half Moon Bay",
+      "city": "Peninsula",
+      "date": "Fri Dec 18",
+      "date_raw": "2026-12-18T10:30:00-08:00",
+      "time": "10:30 AM",
+      "description": "Come along on an imaginary adventure. Hear new stories, sing songs, and learn wiggles that the whole family can enjoy together, from toddlers to grown-ups.",
+      "url": "https://smcl.bibliocommons.com/events/6958493ae3e3999b5c057d99",
+      "image": "",
+      "source": "San Mateo County Libraries",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "toddler"
+      ],
+      "kind": "music"
+    },
+    {
+      "id": "smcl-6a32cf43414ef43d00973114-12181030",
+      "title": "Baby Bounce & Grown-Up Gathering",
+      "type": "family",
+      "venue": "San Carlos",
+      "city": "Peninsula",
+      "date": "Fri Dec 18",
+      "date_raw": "2026-12-18T10:30:00-08:00",
+      "time": "10:30 AM",
+      "description": "Centered around parent/caregiver-child interactions, this storytime is for newborns and babies up to 18 months old . Please join us for rhymes, lap bounces, singing, and a story. The storytime portion runs 10:30-11:00 AM",
+      "url": "https://smcl.bibliocommons.com/events/6a32cf43414ef43d00973114",
+      "image": "",
+      "source": "San Mateo County Libraries",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "baby",
+        "toddler"
+      ],
+      "kind": "movement"
+    },
+    {
+      "id": "smcl-6a481bbedfaffd2186cace70-12181030",
+      "title": "Family Storytime With Stay & Play",
+      "type": "family",
+      "venue": "Foster City",
+      "city": "Peninsula",
+      "date": "Fri Dec 18",
+      "date_raw": "2026-12-18T10:30:00-08:00",
+      "time": "10:30 AM",
+      "description": "Join us for a delightful Family Storytime, featuring a range of stories, songs and lap bounces or movement rhymes. Ideal for children between the ages of 0-5 and their caregivers, we provide a welcoming environment to fo",
+      "url": "https://smcl.bibliocommons.com/events/6a481bbedfaffd2186cace70",
+      "image": "",
+      "source": "San Mateo County Libraries",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "preschool",
+        "kids"
+      ],
+      "kind": "play"
+    },
+    {
+      "id": "smcl-69555a77bbe7a1f3ba645f2c-12181030",
+      "title": "Bilingual Storytime / Hora de Cuentos Biling\u00fce",
+      "type": "family",
+      "venue": "East Palo Alto",
+      "city": "Peninsula",
+      "date": "Fri Dec 18",
+      "date_raw": "2026-12-18T10:30:00-08:00",
+      "time": "10:30 AM",
+      "description": "Join us for bilingual Spanish and English stories and music the whole family will love! Children of all ages will enjoy listening, singing, and playing along. Afterwards, stay for a fun craft activity! \u00a1Acomp\u00e1\u00f1enos para ",
+      "url": "https://smcl.bibliocommons.com/events/69555a77bbe7a1f3ba645f2c",
+      "image": "",
+      "source": "San Mateo County Libraries",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "kids"
+      ],
+      "kind": "storytime"
+    },
+    {
+      "id": "smcl-6b0366bf6aae8314dada3000-12181100",
+      "title": "Bookmobile Stop at Moss Beach Park",
+      "type": "family",
+      "venue": "Moss Beach Park",
+      "city": "Peninsula",
+      "date": "Fri Dec 18",
+      "date_raw": "2026-12-18T11:00:00-08:00",
+      "time": "11:00 AM",
+      "description": "Check us out! The Bookmobile extends full library services to residents in rural areas. We have books, DVDs, and the Library of Things. Materials are available in English and other languages for children and adults. Come",
+      "url": "https://smcl.bibliocommons.com/events/6b0366bf6aae8314dada3000",
+      "image": "",
+      "source": "San Mateo County Libraries",
+      "is_free": true,
+      "kid_friendly": true,
+      "ages": [
+        "kids"
+      ],
+      "kind": "outdoors"
     },
     {
       "id": "tm-Z7r9jZ1AAZPZs",
@@ -9301,12 +9301,12 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3688513111473028281",
+      "id": "gpc-7410952507528506897",
       "title": "Today",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
       "city": "Oakland",
-      "date": "Thu Dec 3",
+      "date": "Fri Dec 4",
       "date_raw": "",
       "time": "See website",
       "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
@@ -9316,52 +9316,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-2426310334359393491",
-      "title": "3/TM,M/60-80",
-      "type": "bike",
-      "venue": "Grizzly Peak Cyclists",
-      "city": "Oakland",
-      "date": "Thu Dec 3",
-      "date_raw": "",
-      "time": "See website",
-      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
-      "url": "https://www.grizz.org/rides/",
-      "source": "Grizzly Peak Cyclists",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "gpc-9127080661330060002",
-      "title": "5/TM/16.5",
-      "type": "bike",
-      "venue": "Grizzly Peak Cyclists",
-      "city": "Oakland",
-      "date": "Thu Dec 3",
-      "date_raw": "",
-      "time": "See website",
-      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
-      "url": "https://www.grizz.org/rides/",
-      "source": "Grizzly Peak Cyclists",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "gpc-8133066688125202454",
-      "title": "5/0/17",
-      "type": "bike",
-      "venue": "Grizzly Peak Cyclists",
-      "city": "Oakland",
-      "date": "Thu Dec 3",
-      "date_raw": "",
-      "time": "See website",
-      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
-      "url": "https://www.grizz.org/rides/",
-      "source": "Grizzly Peak Cyclists",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "gpc-6910812963870457525",
+      "id": "gpc-5083273814347696780",
       "title": "1/T/34",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9376,7 +9331,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-2761144649089331558",
+      "id": "gpc-5963378766007807870",
       "title": "2/LT/35",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9391,7 +9346,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-120173211776282316",
+      "id": "gpc-4615474800714227911",
       "title": "3!/TM/62",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9406,7 +9361,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-4960444196889997124",
+      "id": "gpc-2750551671326625174",
       "title": "4/TM/50",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9421,7 +9376,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3843459045830389327",
+      "id": "gpc-7283270780834221908",
       "title": "3!/TM/16",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9436,22 +9391,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-194582721267021999",
-      "title": "5!/T/40 miles",
-      "type": "bike",
-      "venue": "Grizzly Peak Cyclists",
-      "city": "Oakland",
-      "date": "Tue Dec 8",
-      "date_raw": "",
-      "time": "See website",
-      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
-      "url": "https://www.grizz.org/rides/",
-      "source": "Grizzly Peak Cyclists",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "gpc-7982114433997221626",
+      "id": "gpc-1562386696937444587",
       "title": "5/TM/10",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9466,7 +9406,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-4775127513875360358",
+      "id": "gpc-7082166712622275799",
       "title": "2/L/35 to 4/T/50",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9481,7 +9421,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-6322787150575892808",
+      "id": "gpc-1773403692661028611",
       "title": "Meeting",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9496,7 +9436,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3303049596280739476",
+      "id": "gpc-4252017093648902414",
       "title": "3/TM,M/60-80",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9511,7 +9451,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-8065023348540962331",
+      "id": "gpc-5050145735760690566",
       "title": "5/TM/16.5",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9526,7 +9466,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-4602506381791935337",
+      "id": "gpc-9177269032461915897",
       "title": "5/0/17",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9541,7 +9481,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-750356933547439380",
+      "id": "gpc-1541985609079595197",
       "title": "3/LT/18",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9556,7 +9496,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3139891144170222046",
+      "id": "gpc-7397247363714484105",
       "title": "4/T/49",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9571,7 +9511,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-7585352306637177354",
+      "id": "gpc-3432197760648817342",
       "title": "4/TM/35",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -9586,12 +9526,72 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-5499562569141541631",
+      "id": "gpc-8144260611584372860",
       "title": "4/TM/58",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
       "city": "Oakland",
       "date": "Sat Dec 12",
+      "date_raw": "",
+      "time": "See website",
+      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
+      "url": "https://www.grizz.org/rides/",
+      "source": "Grizzly Peak Cyclists",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "gpc-3458283967583289430",
+      "title": "3!/TM/16",
+      "type": "bike",
+      "venue": "Grizzly Peak Cyclists",
+      "city": "Oakland",
+      "date": "Mon Dec 14",
+      "date_raw": "",
+      "time": "See website",
+      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
+      "url": "https://www.grizz.org/rides/",
+      "source": "Grizzly Peak Cyclists",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "gpc-7345347074674944313",
+      "title": "5!/T/40 miles",
+      "type": "bike",
+      "venue": "Grizzly Peak Cyclists",
+      "city": "Oakland",
+      "date": "Tue Dec 15",
+      "date_raw": "",
+      "time": "See website",
+      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
+      "url": "https://www.grizz.org/rides/",
+      "source": "Grizzly Peak Cyclists",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "gpc-7846541868839486421",
+      "title": "2/L/35 to 4/T/50",
+      "type": "bike",
+      "venue": "Grizzly Peak Cyclists",
+      "city": "Oakland",
+      "date": "Wed Dec 16",
+      "date_raw": "",
+      "time": "See website",
+      "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
+      "url": "https://www.grizz.org/rides/",
+      "source": "Grizzly Peak Cyclists",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "gpc-4107510168957741481",
+      "title": "3/TM,M/60-80",
+      "type": "bike",
+      "venue": "Grizzly Peak Cyclists",
+      "city": "Oakland",
+      "date": "Thu Dec 17",
       "date_raw": "",
       "time": "See website",
       "description": "Group ride \u2014 check grizz.org for pace, distance, and meeting point.",
