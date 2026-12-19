@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T21:35:14.201831+00:00",
-  "count": 439,
+  "updated_at": "2026-12-19T03:52:55.451276+00:00",
+  "count": 462,
   "events": [
     {
-      "id": "ical-8278163325742222302",
+      "id": "ical-8131222694949750665",
       "title": "The Noon Ride",
       "type": "bike",
       "venue": "2210 Page Mill Rd\\, Los Altos Hills\\, CA 94022\\, USA",
@@ -18,7 +18,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-8488256745380843360",
+      "id": "ical-8784967939349566077",
       "title": "Rapha RADLER WILLKOMMEN-HAPPY HOUR!",
       "type": "bike",
       "venue": "2198 Filbert St\\, San Francisco\\, CA 94123\\, USA",
@@ -33,7 +33,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-6540473029802161079",
+      "id": "ical-7646875035579670908",
       "title": "SFCC COFFEE RIDE",
       "type": "bike",
       "venue": "37.773497\\, -122.441015",
@@ -48,7 +48,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1601378590266331480",
+      "id": "ical-2971162486252051009",
       "title": "SF Bike Party",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -63,7 +63,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3475337600896490010",
+      "id": "ical-2052006421057201642",
       "title": "Bespoke Cycles Shop Ride",
       "type": "bike",
       "venue": "SF Bay Area Bike Rides",
@@ -78,7 +78,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-8299414347599490623",
+      "id": "ical-2854055723684104266",
       "title": "Scotty\u2019s Ride",
       "type": "bike",
       "venue": "Golden Gate Bridge Welcome Center\\, Golden Gate Bridge\\, Coastal T",
@@ -93,67 +93,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1014012782338386530",
-      "title": "Roasters Ride",
-      "type": "bike",
-      "venue": "Java Hut\\, 760 Center Blvd\\, Fairfax\\, CA 94930\\, USA",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "Start: 9:00am on Saturdays at the Java Hut in Fairfax\\, CA. A l",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-7387119727633296261",
-      "title": "Alto Velo A Ride",
-      "type": "bike",
-      "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "<a href=\"https://www.altovelo.org/a-ride\">https://www.altovelo.",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-6145728383258156827",
-      "title": "Alto Velo Women\u2019s/WTFNB Ride",
-      "type": "bike",
-      "venue": "Varies Weekly",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "<a href=\"https://www.altovelo.org/womens-ride\">https://www.alto",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-5989472304912499023",
-      "title": "The Spectrum Ride",
-      "type": "bike",
-      "venue": "West Homestead Road\\, W Homestead Rd\\, Cupertino\\, CA\\, USA",
-      "city": "SF",
-      "date": "Sat Dec 2",
-      "date_raw": "2023-12-02T09:00:00",
-      "time": "9:00 AM",
-      "description": "Start: Saturday at 9 am\\, and typically rolls past downtown Los",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-8927423085826607088",
+      "id": "ical-7622489851450794136",
       "title": "Alto Velo C Ride",
       "type": "bike",
       "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
@@ -168,7 +108,52 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-7641488241725645529",
+      "id": "ical-8873343613589692004",
+      "title": "Alto Velo Women\u2019s/WTFNB Ride",
+      "type": "bike",
+      "venue": "Varies Weekly",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "<a href=\"https://www.altovelo.org/womens-ride\">https://www.alto",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-5832971817704579284",
+      "title": "The Spectrum Ride",
+      "type": "bike",
+      "venue": "West Homestead Road\\, W Homestead Rd\\, Cupertino\\, CA\\, USA",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "Start: Saturday at 9 am\\, and typically rolls past downtown Los",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-4939046740762581927",
+      "title": "Roasters Ride",
+      "type": "bike",
+      "venue": "Java Hut\\, 760 Center Blvd\\, Fairfax\\, CA 94930\\, USA",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "Start: 9:00am on Saturdays at the Java Hut in Fairfax\\, CA. A l",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-6193298092832764293",
       "title": "Alto Velo B Ride",
       "type": "bike",
       "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
@@ -183,7 +168,22 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-7144766704305321554",
+      "id": "ical-7106060019619226966",
+      "title": "Alto Velo A Ride",
+      "type": "bike",
+      "venue": "Summit Bicycles\\, 392 California Ave\\, Palo Alto\\, CA 94306\\, USA",
+      "city": "SF",
+      "date": "Sat Dec 2",
+      "date_raw": "2023-12-02T09:00:00",
+      "time": "9:00 AM",
+      "description": "<a href=\"https://www.altovelo.org/a-ride\">https://www.altovelo.",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-795689621764439820",
       "title": "Fatcake FTWNB + Allies Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -198,7 +198,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2235420675452979149",
+      "id": "ical-1435370860436043480",
       "title": "Pas Normal Social Road Ride",
       "type": "bike",
       "venue": "Pas Normal Studios San Francisco\\, 799 Haight St\\, San Francisco\\,",
@@ -213,7 +213,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-7298077683975987764",
+      "id": "ical-803482368749201045",
       "title": "The Morning Ride",
       "type": "bike",
       "venue": "296 Main St\\, Los Altos\\, CA 94022\\, USA",
@@ -228,7 +228,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-4386504164411393569",
+      "id": "ical-6306472347735611130",
       "title": "Fatcake HEADLANDS + ARSICAULT BAKERY Ride",
       "type": "bike",
       "venue": "Golden Gate Bridge Welcome Center\\, Golden Gate Bridge\\, Coastal T",
@@ -243,7 +243,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1714553051123120082",
+      "id": "ical-3127580752465410684",
       "title": "Ornot After Cake Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -258,7 +258,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5894816776699495848",
+      "id": "ical-3567328944436507401",
       "title": "SF Bike & Brew",
       "type": "bike",
       "venue": "Varies Weekly",
@@ -273,7 +273,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1030807453077197746",
+      "id": "ical-7818677593644919494",
       "title": "Rapha RCC SF DONUT RIDE",
       "type": "bike",
       "venue": "Rapha San Francisco\\, 2198 Filbert St\\, San Francisco\\, CA 94123\\,",
@@ -288,7 +288,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2431337775282901949",
+      "id": "ical-8803209205942207620",
       "title": "Butterlap",
       "type": "bike",
       "venue": "Fort Point Ferry Building\\, One\\, Ferry Building\\, San Francisco\\,",
@@ -303,22 +303,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2098820615619764174",
-      "title": "Fatcake WILDCARD Ride",
-      "type": "bike",
-      "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
-      "city": "SF",
-      "date": "Thu Dec 7",
-      "date_raw": "2023-12-07T06:30:00",
-      "time": "6:30 AM",
-      "description": "<a href=\"https://www.fatcake.cc/rides\">https://www.fatcake.cc/r",
-      "url": "",
-      "source": "SF Bay Area Bike Rides",
-      "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "ical-5611682502384862056",
+      "id": "ical-4405035130540132576",
       "title": "Fatcake FIRST DONUT ALLEY Ride",
       "type": "bike",
       "venue": "RGM9+4V\\, Sausalito\\, CA 94965\\, USA",
@@ -333,7 +318,22 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-9192647692790588210",
+      "id": "ical-1942031317418822076",
+      "title": "Fatcake WILDCARD Ride",
+      "type": "bike",
+      "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
+      "city": "SF",
+      "date": "Thu Dec 7",
+      "date_raw": "2023-12-07T06:30:00",
+      "time": "6:30 AM",
+      "description": "<a href=\"https://www.fatcake.cc/rides\">https://www.fatcake.cc/r",
+      "url": "",
+      "source": "SF Bay Area Bike Rides",
+      "is_free": true,
+      "kid_friendly": false
+    },
+    {
+      "id": "ical-2264946800633728879",
       "title": "Ornot Women's Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -348,7 +348,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-859115944141627259",
+      "id": "ical-5521020587764072654",
       "title": "East Bay Bike Party",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -363,7 +363,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3879239087789603136",
+      "id": "ical-4424198577174344978",
       "title": "Huckberry Ramble",
       "type": "bike",
       "venue": "Huckleberry Bicycles\\, 1255 Battery St Suite 120\\, San Francisco\\,",
@@ -378,7 +378,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-8729502659002852426",
+      "id": "ical-1336776910112713383",
       "title": "Rapha RCCSFC EAST BAY RIDE",
       "type": "bike",
       "venue": "1934 Broadway\\, Oakland\\, CA 94612\\, USA",
@@ -393,7 +393,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-1869132301747147781",
+      "id": "ical-664983708639797274",
       "title": "Fatcake FTWNB Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -408,7 +408,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2121136903180340649",
+      "id": "ical-2806105021025144739",
       "title": "Ornot After Work Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -423,7 +423,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3343498285502303176",
+      "id": "ical-2520946430290312438",
       "title": "San Jose Bike Party",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -438,7 +438,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2235660177143713510",
+      "id": "ical-3311756760635801872",
       "title": "Let It Slow Ride",
       "type": "bike",
       "venue": "Duboce Park\\, San Francisco\\, CA 94117\\, USA",
@@ -453,7 +453,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-7890049372519455854",
+      "id": "ical-4516127187218484556",
       "title": "Midnight Mystery Ride SF Chapter",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -468,7 +468,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3721810586905719794",
+      "id": "ical-4522431516885692505",
       "title": "Fatcake FTWNB Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -483,7 +483,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-4369075868978693269",
+      "id": "ical-7848711294861276146",
       "title": "Ornot Women's Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -498,7 +498,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-4988156568072362463",
+      "id": "ical-4262087693537502099",
       "title": "Fatcake FTWNB Wildcard Ride",
       "type": "bike",
       "venue": "Conservatory of Flowers\\, 100 John F Kennedy Dr\\, San Francisco\\,",
@@ -513,7 +513,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-5664140471498956530",
+      "id": "ical-7337180787992393096",
       "title": "Ornot After Work Ride",
       "type": "bike",
       "venue": "Ornot Bike\\, 55 Clement St\\, San Francisco\\, CA 94118\\, USA",
@@ -528,7 +528,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-3072941252962574761",
+      "id": "ical-633577768437766402",
       "title": "SF Critical Mass",
       "type": "bike",
       "venue": "Varies Monthly",
@@ -543,7 +543,7 @@
       "kid_friendly": false
     },
     {
-      "id": "ical-2576478600287322931",
+      "id": "ical-7490099870943276745",
       "title": "Huckberry TWO TICKETS TO PARADISE ride",
       "type": "bike",
       "venue": "Huckleberry Bicycles\\, 1255 Battery St Suite 120\\, San Francisco\\,",
@@ -555,78 +555,6 @@
       "url": "",
       "source": "SF Bay Area Bike Rides",
       "is_free": true,
-      "kid_friendly": false
-    },
-    {
-      "id": "oaklandlibrary-6b0f24e8aaa9d702a9279019-12181500",
-      "title": "Winter Light Craft",
-      "type": "family",
-      "venue": "Elmhurst Branch",
-      "city": "Oakland",
-      "date": "Fri Dec 18",
-      "date_raw": "2026-12-18T15:00:00-08:00",
-      "time": "3:00 PM",
-      "description": "Need a little cheer on these rainy and cloudy days? Join us for a simple craft: create a little stained-glass picture to hang in your window.",
-      "url": "https://oaklandlibrary.bibliocommons.com/events/6b0f24e8aaa9d702a9279019",
-      "image": "",
-      "source": "Oakland Library",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "preschool"
-      ],
-      "kind": "other"
-    },
-    {
-      "id": "smcl-6b0366e932ce6d08d54cdb20-12181530",
-      "title": "Bookmobile Stop at Pillar Ridge",
-      "type": "family",
-      "venue": "Moss Beach Pillar Ridge Community",
-      "city": "Peninsula",
-      "date": "Fri Dec 18",
-      "date_raw": "2026-12-18T15:30:00-08:00",
-      "time": "3:30 PM",
-      "description": "Check us out! The Bookmobile extends full library services to residents in rural areas. We have books, DVDs, and the Library of Things. Materials are available in English and other languages for children and adults. Come",
-      "url": "https://smcl.bibliocommons.com/events/6b0366e932ce6d08d54cdb20",
-      "image": "",
-      "source": "San Mateo County Libraries",
-      "is_free": true,
-      "kid_friendly": true,
-      "ages": [
-        "kids"
-      ],
-      "kind": "storytime"
-    },
-    {
-      "id": "tm-Z7r9jZ1AAZPZs",
-      "title": "Elf the Musical (Touring)",
-      "type": "theater",
-      "venue": "Golden Gate Theatre",
-      "city": "SF",
-      "date": "Fri Dec 18",
-      "date_raw": "2026-12-19T03:00:00Z",
-      "time": "7:00 PM",
-      "description": "",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZPZs",
-      "image": "https://s1.ticketm.net/dam/a/65d/b5f910b2-ed52-4a16-b77c-54c5673a565d_RETINA_PORTRAIT_16_9.jpg",
-      "source": "Ticketmaster",
-      "is_free": false,
-      "kid_friendly": false
-    },
-    {
-      "id": "tm-Z7r9jZ1AA7486",
-      "title": "Robert Glasper",
-      "type": "music",
-      "venue": "Yoshi's",
-      "city": "Oakland",
-      "date": "Fri Dec 18",
-      "date_raw": "2026-12-19T03:30:00Z",
-      "time": "7:30 PM",
-      "description": "",
-      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7486",
-      "image": "https://s1.ticketm.net/dam/a/a32/f53c453d-a40b-419f-b6c3-ca16d6454a32_RETINA_PORTRAIT_16_9.jpg",
-      "source": "Ticketmaster",
-      "is_free": false,
       "kid_friendly": false
     },
     {
@@ -1814,7 +1742,7 @@
       "kind": "movement"
     },
     {
-      "id": "sfpl-4643408070394522772",
+      "id": "sfpl-1071417075021307715",
       "title": "Social: Genealogy Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -1829,7 +1757,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-7916831031478032821",
+      "id": "sfpl-6020310153616647609",
       "title": "Tutorial: Drop-In eBook Help",
       "type": "talks",
       "venue": "SF Public Library",
@@ -2390,7 +2318,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-1675865861225397063",
+      "id": "sfpl-564977725944240129",
       "title": "Tutorial: Meet One-on-One with a CERTIFIED FINANCIAL PLANNER\u2122",
       "type": "talks",
       "venue": "SF Public Library",
@@ -3315,7 +3243,7 @@
       "kind": "movement"
     },
     {
-      "id": "sfpl-8931556976592014254",
+      "id": "sfpl-6221228788586637457",
       "title": "Social: Genealogy Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -3351,7 +3279,7 @@
       "kind": "storytime"
     },
     {
-      "id": "sfpl-2426328021439724772",
+      "id": "sfpl-832793958051649110",
       "title": "Dialogue: ESL Online Convo Club",
       "type": "talks",
       "venue": "SF Public Library",
@@ -3901,7 +3829,7 @@
       "kid_friendly": false
     },
     {
-      "id": "sfpl-5029245893049006570",
+      "id": "sfpl-1668931362367630551",
       "title": "Tutorial: Meet One-on-One with a CERTIFIED FINANCIAL PLANNER\u2122",
       "type": "talks",
       "venue": "SF Public Library",
@@ -4616,6 +4544,38 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AAAzGN",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Tue Jan 12",
+      "date_raw": "2027-01-13T03:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGN",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAzG0",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Wed Jan 13",
+      "date_raw": "2027-01-13T21:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzG0",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_fH4Ykft",
       "title": "CAKE - United for Ukraine - 1/13",
       "type": "music",
@@ -4627,6 +4587,22 @@
       "description": "",
       "url": "https://www.ticketmaster.com/cake-united-for-ukraine-113-oakland-california-01-13-2027/event/1C00654F15C06529",
       "image": "https://s1.ticketm.net/dam/a/c86/837b7ccd-3560-4931-a5a9-fa54b49eec86_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAzGP",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Wed Jan 13",
+      "date_raw": "2027-01-14T03:00:00Z",
+      "time": "7:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGP",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -4648,6 +4624,22 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AAAzGJ",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Thu Jan 14",
+      "date_raw": "2027-01-15T03:00:00Z",
+      "time": "7:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGJ",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-Z7r9jZ1AAe4Qo",
       "title": "LSD and The Search For God w/ Cryogeyser",
       "type": "music",
@@ -4659,6 +4651,22 @@
       "description": "",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe4Qo",
       "image": "",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAzGE",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Fri Jan 15",
+      "date_raw": "2027-01-16T03:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGE",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -4680,6 +4688,22 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AAAzGI",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Jan 16",
+      "date_raw": "2027-01-16T21:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGI",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_4hUd3wh",
       "title": "Greensky Bluegrass",
       "type": "music",
@@ -4691,6 +4715,38 @@
       "description": "",
       "url": "https://www.ticketmaster.com/greensky-bluegrass-oakland-california-01-16-2027/event/1C006556F60D2C9B",
       "image": "https://s1.ticketm.net/dam/a/2fb/c34d8807-4bf6-4a72-8c83-e3c2379e82fb_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAzGt",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Jan 16",
+      "date_raw": "2027-01-17T03:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGt",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAzGY",
+      "title": "Jersey Boys (Touring) - No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sun Jan 17",
+      "date_raw": "2027-01-17T21:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzGY",
+      "image": "https://s1.ticketm.net/dam/a/4aa/4b0af66c-4ba5-4108-a8d3-0b5fb2a474aa_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -4849,6 +4905,22 @@
       "time": "1:00 PM",
       "description": "",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeFPt",
+      "image": "https://s1.ticketm.net/dam/a/241/941e4b5a-5117-4186-882f-ef96ae19b241_952621_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAUOM",
+      "title": "The Wild Kratts Live! (All attendees require a ticket, including children in laps)",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Jan 23",
+      "date_raw": "2027-01-24T01:00:00Z",
+      "time": "5:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUOM",
       "image": "https://s1.ticketm.net/dam/a/241/941e4b5a-5117-4186-882f-ef96ae19b241_952621_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
@@ -5179,6 +5251,22 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AA7_ko",
+      "title": "The Bodyguard (Touring) - Recommended ages 13+",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Thu Feb 11",
+      "date_raw": "2027-02-12T03:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_ko",
+      "image": "https://s1.ticketm.net/dam/a/c82/88e88dd8-ee10-43c0-af7c-f8e506694c82_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_KFrbG76",
       "title": "Death From Above 1979",
       "type": "music",
@@ -5211,6 +5299,22 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AAkd0g",
+      "title": "The Bodyguard (Touring) - Recommended ages 13+",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Fri Feb 12",
+      "date_raw": "2027-02-13T03:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkd0g",
+      "image": "https://s1.ticketm.net/dam/a/c82/88e88dd8-ee10-43c0-af7c-f8e506694c82_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_KNr5HpR",
       "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
       "type": "music",
@@ -5222,6 +5326,22 @@
       "description": "",
       "url": "https://www.ticketmaster.com/michael-shannon-jason-narducy-and-friends-san-francisco-california-02-12-2027/event/1C006538DE2FC5AF",
       "image": "https://s1.ticketm.net/dam/a/f38/2c3a9de1-282c-4ace-98e4-d2c676f40f38_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7_k3",
+      "title": "The Bodyguard (Touring) - Recommended ages 13+",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Feb 13",
+      "date_raw": "2027-02-13T21:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_k3",
+      "image": "https://s1.ticketm.net/dam/a/c82/88e88dd8-ee10-43c0-af7c-f8e506694c82_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -5259,6 +5379,22 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AAkd0U",
+      "title": "The Bodyguard (Touring) - Recommended ages 13+",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Feb 13",
+      "date_raw": "2027-02-14T03:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkd0U",
+      "image": "https://s1.ticketm.net/dam/a/c82/88e88dd8-ee10-43c0-af7c-f8e506694c82_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_KNrGHpT",
       "title": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
       "type": "music",
@@ -5286,6 +5422,38 @@
       "description": "",
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxOV",
       "image": "https://s1.ticketm.net/dam/a/879/eb0656ac-c826-4a4a-944e-7ba18cf9f879_816351_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7P0e",
+      "title": "Interplanetary Criminal (18 and Over)",
+      "type": "music",
+      "venue": "The Regency Ballroom",
+      "city": "SF",
+      "date": "Sat Feb 13",
+      "date_raw": "2027-02-14T04:00:00Z",
+      "time": "8:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7P0e",
+      "image": "https://s1.ticketm.net/dam/a/d98/b3f42ea1-74e9-4fdf-a6ed-4ec60a2bad98_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7_k8",
+      "title": "The Bodyguard (Touring) - Recommended ages 13+",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sun Feb 14",
+      "date_raw": "2027-02-14T21:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7_k8",
+      "image": "https://s1.ticketm.net/dam/a/c82/88e88dd8-ee10-43c0-af7c-f8e506694c82_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -5605,6 +5773,22 @@
       "description": "",
       "url": "https://www.ticketmaster.com/an-evening-with-they-might-be-san-francisco-california-03-05-2027/event/1C0065579F46F0C2",
       "image": "https://s1.ticketm.net/dam/a/00d/6773c392-9fbc-4702-a25b-aa645fdd000d_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAxq0",
+      "title": "Fey",
+      "type": "music",
+      "venue": "UC Theatre",
+      "city": "Oakland",
+      "date": "Fri Mar 5",
+      "date_raw": "2027-03-06T04:00:00Z",
+      "time": "8:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAxq0",
+      "image": "https://s1.ticketm.net/dam/a/406/994f6a4d-502d-40e8-a574-dee0a9c01406_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -6105,6 +6289,38 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AA7N7b",
+      "title": "The Who's Tommy (Touring) - Recommended for ages 16+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Wed Mar 24",
+      "date_raw": "2027-03-24T20:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7N7b",
+      "image": "https://s1.ticketm.net/dam/a/dad/979f4562-38ac-4324-a7a4-86647d367dad_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7N74",
+      "title": "The Who's Tommy (Touring) - Recommended for ages 16+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Wed Mar 24",
+      "date_raw": "2027-03-25T02:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7N74",
+      "image": "https://s1.ticketm.net/dam/a/dad/979f4562-38ac-4324-a7a4-86647d367dad_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_9NvXqal",
       "title": "Forrest Nolan",
       "type": "music",
@@ -6116,6 +6332,22 @@
       "description": "",
       "url": "https://www.ticketmaster.com/forrest-nolan-san-francisco-california-03-24-2027/event/1C006578C1F9D26B",
       "image": "https://s1.ticketm.net/dam/a/e83/ca9d73b0-e06b-42e5-843e-173dcd8f7e83_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7N7_",
+      "title": "The Who's Tommy (Touring) - Recommended for ages 16+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Thu Mar 25",
+      "date_raw": "2027-03-26T02:00:00Z",
+      "time": "7:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7N7_",
+      "image": "https://s1.ticketm.net/dam/a/dad/979f4562-38ac-4324-a7a4-86647d367dad_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -6137,6 +6369,22 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AA7N7p",
+      "title": "The Who's Tommy (Touring) - Recommended for ages 16+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Fri Mar 26",
+      "date_raw": "2027-03-27T02:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7N7p",
+      "image": "https://s1.ticketm.net/dam/a/dad/979f4562-38ac-4324-a7a4-86647d367dad_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-G5vYZ_9xUQDQK",
       "title": "Yoke Lore - Kisses + Fists Tour",
       "type": "music",
@@ -6148,6 +6396,38 @@
       "description": "",
       "url": "https://www.ticketmaster.com/yoke-lore-kisses-fists-tour-san-francisco-california-03-26-2027/event/1C006578B66BB693",
       "image": "https://s1.ticketm.net/dam/a/80e/628caffd-4bca-40ab-ac91-3b850183980e_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7N79",
+      "title": "The Who's Tommy (Touring) - Recommended for ages 16+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Mar 27",
+      "date_raw": "2027-03-27T20:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7N79",
+      "image": "https://s1.ticketm.net/dam/a/dad/979f4562-38ac-4324-a7a4-86647d367dad_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AA7N7O",
+      "title": "The Who's Tommy (Touring) - Recommended for ages 16+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat Mar 27",
+      "date_raw": "2027-03-28T02:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7N7O",
+      "image": "https://s1.ticketm.net/dam/a/dad/979f4562-38ac-4324-a7a4-86647d367dad_RETINA_PORTRAIT_16_9.jpg",
       "source": "Ticketmaster",
       "is_free": false,
       "kid_friendly": false
@@ -7127,6 +7407,86 @@
       "kid_friendly": false
     },
     {
+      "id": "tm-Z7r9jZ1AAk34w",
+      "title": "Sound Of Music (Touring) - Recommended for ages 7+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Fri May 21",
+      "date_raw": "2027-05-22T02:30:00Z",
+      "time": "7:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk34w",
+      "image": "https://s1.ticketm.net/dam/a/e78/7f5c2e16-5e31-48d2-bd85-df2314ceae78_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAI1F",
+      "title": "Sound Of Music (Touring) - Recommended for ages 7+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat May 22",
+      "date_raw": "2027-05-22T20:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI1F",
+      "image": "https://s1.ticketm.net/dam/a/e78/7f5c2e16-5e31-48d2-bd85-df2314ceae78_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAk34S",
+      "title": "Sound Of Music (Touring) - Recommended for ages 7+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sat May 22",
+      "date_raw": "2027-05-23T02:00:00Z",
+      "time": "7:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk34S",
+      "image": "https://s1.ticketm.net/dam/a/e78/7f5c2e16-5e31-48d2-bd85-df2314ceae78_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAk34V",
+      "title": "Sound Of Music (Touring) - Recommended for ages 7+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sun May 23",
+      "date_raw": "2027-05-23T20:00:00Z",
+      "time": "1:00 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk34V",
+      "image": "https://s1.ticketm.net/dam/a/e78/7f5c2e16-5e31-48d2-bd85-df2314ceae78_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
+      "id": "tm-Z7r9jZ1AAAI16",
+      "title": "Sound Of Music (Touring) - Recommended for ages 7+. No children under 5 allowed",
+      "type": "theater",
+      "venue": "Golden Gate Theatre",
+      "city": "SF",
+      "date": "Sun May 23",
+      "date_raw": "2027-05-24T01:30:00Z",
+      "time": "6:30 PM",
+      "description": "",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI16",
+      "image": "https://s1.ticketm.net/dam/a/e78/7f5c2e16-5e31-48d2-bd85-df2314ceae78_RETINA_PORTRAIT_16_9.jpg",
+      "source": "Ticketmaster",
+      "is_free": false,
+      "kid_friendly": false
+    },
+    {
       "id": "tm-Z7r9jZ1AAAt_S",
       "title": "Haute and Freddy",
       "type": "music",
@@ -7383,7 +7743,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-7552197381566076249",
+      "id": "gpc-1475628434617908207",
       "title": "Today",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7398,7 +7758,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-4423474958826216863",
+      "id": "gpc-672335503661893737",
       "title": "3/TM/55",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7413,7 +7773,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3785177929410738335",
+      "id": "gpc-5006528594582435385",
       "title": "2/T/34",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7428,7 +7788,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-591016244429907353",
+      "id": "gpc-7512744504041418051",
       "title": "3!/TM/16",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7443,7 +7803,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3539053392826651620",
+      "id": "gpc-4797054209338420747",
       "title": "2/L/35 to 4/T/50",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7458,7 +7818,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3677162888365673722",
+      "id": "gpc-7208796417613816099",
       "title": "3/TM,M/60-80",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7473,7 +7833,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-9019025843437007928",
+      "id": "gpc-2068007522175027838",
       "title": "5/TM/16.5",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7488,7 +7848,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-8579561761494949871",
+      "id": "gpc-4870272652103342729",
       "title": "5/0/17",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7503,7 +7863,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-2288488602448079582",
+      "id": "gpc-405921473264407393",
       "title": "3!/TM/16",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7518,7 +7878,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3921782822249407959",
+      "id": "gpc-3824018513216820026",
       "title": "2/L/35 to 4/T/50",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7533,7 +7893,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-9006675834354097182",
+      "id": "gpc-6382923311573181714",
       "title": "3/TM,M/60-80",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7548,7 +7908,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-7447529658569481855",
+      "id": "gpc-8746694675912454271",
       "title": "5/TM/16.5",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7563,7 +7923,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-701709019403563365",
+      "id": "gpc-2962689838111344111",
       "title": "5/0/17",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7578,7 +7938,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-2834923560239555044",
+      "id": "gpc-3308404058304427462",
       "title": "5!/T/39",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7593,7 +7953,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-1668120562971375879",
+      "id": "gpc-265496642673304907",
       "title": "5/TM/34",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7608,7 +7968,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-725937686161110564",
+      "id": "gpc-2989747218055827367",
       "title": "3!/TM/16",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7623,7 +7983,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-1334628507627488773",
+      "id": "gpc-2026908849257712913",
       "title": "2/L/35 to 4/T/50",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7638,7 +7998,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-3892926847793999656",
+      "id": "gpc-1202496285877179421",
       "title": "3/TM,M/60-80",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7653,7 +8013,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-5095123611825201677",
+      "id": "gpc-1218283907843808105",
       "title": "5/TM/16.5",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
@@ -7668,7 +8028,7 @@
       "kid_friendly": false
     },
     {
-      "id": "gpc-4081739518036239314",
+      "id": "gpc-5614064538065247954",
       "title": "5/0/17",
       "type": "bike",
       "venue": "Grizzly Peak Cyclists",
